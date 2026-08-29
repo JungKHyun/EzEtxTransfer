@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python make_icon.py)",
+      "Bash(python -c ' *)",
+      "Bash(python -m PyInstaller --onefile --windowed --icon=icon.ico --name FolderBatchConverter folder_batch_converter.py)",
+      "Bash(./dist/FolderBatchConverter.exe)",
+      "Bash(tasklist //FI \"IMAGENAME eq FolderBatchConverter.exe\")",
+      "Bash(powershell -Command \"Get-Process FolderBatchConverter -ErrorAction SilentlyContinue\")",
+      "Bash(powershell -Command ' *)",
+      "Bash(taskkill //F //IM FolderBatchConverter.exe)"
+    ]
+  }
+}
